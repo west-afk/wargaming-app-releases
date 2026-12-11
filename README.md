@@ -18,6 +18,8 @@ The weekly flight test log, tied to Linear. Pick your computer below.
 2. Make it runnable: right-click the file, choose Properties, then allow executing. Or run `chmod +x Wargaming-Log-Linux-Download.AppImage`.
 3. Double-click to open. It updates itself.
 
+**Pin it to the taskbar:** open the app, go to Settings, and click **Add to menu** under Pin to taskbar. Then find Flight Test Wargaming Log in your applications menu, right-click it, and choose Add to favorites or Pin. (If you use the .deb package below, it is already in your applications menu.)
+
 Prefer a package? [Linux Download (.deb)](https://github.com/west-afk/wargaming-app-releases/releases/latest/download/Wargaming-Log-Linux-Download.deb) for Debian and Ubuntu. It needs a manual reinstall for each update.
 
 ## First time you open it: connect to Linear
